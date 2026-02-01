@@ -1,0 +1,50 @@
+[
+  {
+    "ContainingType": "Backend_PCM_347.Controllers.MembersController",
+    "Method": "GetWallet",
+    "RelativePath": "api/Members/{id}/wallet",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Backend_PCM_347.Controllers.MembersController",
+    "Method": "Deposit",
+    "RelativePath": "api/Members/deposit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Backend_PCM_347.Controllers.DepositRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Backend_PCM_347.Controllers.MembersController",
+    "Method": "Login",
+    "RelativePath": "api/Members/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Backend_PCM_347.Controllers.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

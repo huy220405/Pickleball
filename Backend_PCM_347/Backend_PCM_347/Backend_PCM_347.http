@@ -1,0 +1,6 @@
+@Backend_PCM_347_HostAddress = http://localhost:5203
+
+GET {{Backend_PCM_347_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
